@@ -1,0 +1,18 @@
+{
+  "name": "feedback-osa5",
+  "version": "1.0.0",
+  "description": "Feedback Support osa 5 - Node.js projekti",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "express": "^4.22.1"
+  }
+}
